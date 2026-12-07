@@ -312,7 +312,7 @@ See accompanying IMPLEMENTATION_GUIDE.md for:
 ## How to Create This PR
 
 ### Option 1: GitHub Web Interface (Easiest)
-1. Go to https://github.com/benfoster-dev/Echo-Mirror-Butler-/pulls
+1. Go to https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/pulls
 2. Click "New Pull Request"
 3. Select: `benfoster-dev:feat/issues-592-595-implementation` → `Echo-Mirror-Butler:main`
 4. Copy the PR title and body from above
@@ -324,7 +324,7 @@ See accompanying IMPLEMENTATION_GUIDE.md for:
 gh pr create \
   --title "feat: implement compliance features and logging infrastructure for issues #592-595" \
   --body "$(cat PR_TEMPLATE.md)" \
-  --repo Echo-Mirror-Butler/Echo-Mirror-Butler-
+  --repo chann-pay/chann-pay-Echo-Mirror-Butler-
 ```
 
 ### Option 3: Upload Files Directly

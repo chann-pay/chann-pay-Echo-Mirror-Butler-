@@ -35,8 +35,8 @@ Thank you for contributing! Please read this guide before opening a PR.
 ### Fork & Clone
 
 ```bash
-git clone https://github.com/<your-username>/Echo-Mirror-Butler-.git
-cd Echo-Mirror-Butler-
+git clone https://github.com/<your-username>/chann-pay-Echo-Mirror-Butler-.git
+cd chann-pay-Echo-Mirror-Butler-
 flutter pub get
 ```
 
@@ -73,7 +73,7 @@ flutter run \
 
 ## 2. How to Pick Up an Issue
 
-1. Browse [labelled issues](https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/issues) — look for `good first issue` or `help wanted`
+1. Browse [labelled issues](https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/issues) — look for `good first issue` or `help wanted`
 2. Comment on the issue to claim it before starting work
 3. One issue per contributor at a time — finish or unassign before picking up another
 

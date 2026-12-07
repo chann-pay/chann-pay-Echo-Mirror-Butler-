@@ -11,7 +11,7 @@ The migration `20260829000001_schedule_settle_leaderboard_rewards.sql` schedules
 ## Step 1: Apply the Migration Locally
 
 ```bash
-cd /workspaces/Echo-Mirror-Butler-
+cd /chann-pay/chann-pay-Echo-Mirror-Butler-
 
 # Apply migrations to local Supabase (includes the new settlement scheduling)
 supabase db reset

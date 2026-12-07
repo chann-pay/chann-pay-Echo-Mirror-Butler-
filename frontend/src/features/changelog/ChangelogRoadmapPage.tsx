@@ -143,32 +143,32 @@ export function ChangelogRoadmapPage() {
       status: 'In Progress',
       statusColor: 'bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300 border border-amber-200 dark:border-amber-800',
       description: 'Auditing authentication flows, updating Autofill/Autocomplete attributes for password managers, and polishing public pages.',
-      issueLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/issues',
-      milestoneLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/milestones',
+      issueLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/issues',
+      milestoneLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/milestones',
     },
     {
       title: 'Milestone 2: Non-Custodial Stellar Wallet Integration',
       status: 'Planned',
       statusColor: 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300 border border-blue-200 dark:border-blue-800',
       description: 'Allow users to link external Freighter wallets, receive native ECHO tokens directly, and enable cross-border support tipping.',
-      issueLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/issues',
-      milestoneLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/milestones',
+      issueLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/issues',
+      milestoneLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/milestones',
     },
     {
       title: 'Milestone 3: AI-Driven Personal Companion Model',
       status: 'Planned',
       statusColor: 'bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-300 border border-purple-200 dark:border-purple-800',
       description: 'Implement a customizable LLM agent structure that surfaces tailored wellbeing tips and processes mental health tracking metrics.',
-      issueLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/issues',
-      milestoneLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/milestones',
+      issueLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/issues',
+      milestoneLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/milestones',
     },
     {
       title: 'Milestone 4: Native Mobile Client Launch',
       status: 'Planned',
       statusColor: 'bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300 border border-green-200 dark:border-green-800',
       description: 'Publish companion Flutter mobile applications on Apple App Store & Google Play Store.',
-      issueLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/issues',
-      milestoneLink: 'https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/milestones',
+      issueLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/issues',
+      milestoneLink: 'https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/milestones',
     },
   ]
 
@@ -350,7 +350,7 @@ export function ChangelogRoadmapPage() {
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <a
-                  href="https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22"
+                  href="https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-all"
@@ -358,7 +358,7 @@ export function ChangelogRoadmapPage() {
                   Good First Issues
                 </a>
                 <a
-                  href="https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-"
+                  href="https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-[var(--surface)] hover:bg-[var(--surface-soft)] text-[var(--text)] border border-[var(--line)] font-semibold px-5 py-2.5 rounded-xl text-sm transition-all"
@@ -383,7 +383,7 @@ export function ChangelogRoadmapPage() {
               Features
             </Link>
             <a
-              href="https://github.com/Echo-Mirror-Butler/Echo-Mirror-Butler-"
+              href="https://github.com/chann-pay/chann-pay-Echo-Mirror-Butler-"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[var(--text)] transition-colors"
